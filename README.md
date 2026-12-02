@@ -48,3 +48,21 @@ sentiment will be simulated for the project.
 
 ## Real-World Significance
 Businesses are integrating AI tools into their daily operations at a much higher rate in todays world. Organizations can gain a better understanding of how managers and employees interact, how information is shared, and who might have the most say over the adoption of AI by using social network analysis. Businesses can identify possible gaps or resistance inside their organizations and improve training, communication, and implementation strategies by identifying these links. In fields like banking, healthcare, retail, and manufacturing, are adapting to new technologies making it crucial for improving productivity and business operations, these ultimately will be helpful to all industries that implemet it.
+AI Adoption Diffusion Simulation
+This feature uses Social Network Analysis to simulate how AI adoption could spread through the Krackhardt High-Tech managers’ advice network.
+
+Strategies Compared
+Degree Centrality: Selects managers with the most network connections.
+Betweenness Centrality: Selects managers who connect different parts of the network.
+Trusted Advisors: Selects managers with the highest incoming advice connections.
+Random Selection: Selects initial AI champions randomly for comparison.
+Business Applications
+Identify influential employees who could support AI implementation.
+Improve communication between departments.
+Develop targeted employee training strategies.
+Compare different approaches to introducing new technology.
+Simulation Outputs
+BUS445_AI_Adoption_Diffusion_Results.csv
+BUS445_AI_Adoption_Diffusion.png
+Important limitation: The original dataset measures managerial advice relationships, not actual AI adoption. Therefore, adoption outcomes are simulated for academic analysis and should not be interpreted as observed organizational behavior.
+
